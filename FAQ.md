@@ -1,0 +1,15 @@
+## How do I change the accent colour, and what do the numbers mean?
+This is explained on the [[accent]] wiki page.
+
+## How do I use my own background image?
+You have to upload a copy of the background, and change the background link in the CSS file. You can use your own private Discord server or a site like imgur to host the image.
+
+The usual caveats apply;
+* The link must start with `https://`
+* The link must end with the file extension eg. `.jpg` or `.png`
+* The image should be a reasonable size
+
+Read the [[acrylic]] wiki page which has some important information about performance.
+
+## How do I make the theme transparent?
+This isn't a feature of this theme.
