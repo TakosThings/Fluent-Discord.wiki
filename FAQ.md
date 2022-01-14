@@ -13,3 +13,7 @@ Read the [[acrylic]] wiki page which has some important information about perfor
 
 ## How do I make the theme transparent?
 This isn't a feature of this theme.
+
+## How do I get the fonts if I'm not on Windows?
+Download them from [Microsoft Docs](https://docs.microsoft.com/en-gb/windows/apps/design/downloads/#fonts) and install them.  
+You only need to download 'Segoe UI Variable' and 'Segoe Fluent Icons'. 'Hololens icon font' is used by the theme, but only in one or two places so it isn't really required.
