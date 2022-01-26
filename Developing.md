@@ -1,6 +1,6 @@
 Some useful information and tools if you're interested in working on the theme or making your own customisations.
 
-## Useful info
+## Useful Info
 Most info is contained in [CONTRIBUTING.md](https://github.com/TakosThings/Fluent-Discord/blob/develop/.github/CONTRIBUTING.md#development).
 
 ## Useful Tools
