@@ -15,3 +15,6 @@ These are some of the tools I use frequently. Vaguely ranked from most useful.
 * [EditorConfig for VS Code](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig) - This extension is a hard requirement. It helps ensure formatting is standardised over the whole project.
 * [Sass](https://marketplace.visualstudio.com/items?itemName=Syler.sass-indented) - Syntax highlighting and Intellisense for Sass. Very useful.
 * [VisuBezier](https://marketplace.visualstudio.com/items?itemName=chriskirknielsen.visubezier) - Somewhat niche extension to visualise `cubic-bezier` animations in-editor.
+
+### Other stuff
+* `setTimeout(function(){ debugger; }, 5000);` - Paste in console to pause script execution. Useful for theming some pop outs
