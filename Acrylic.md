@@ -10,10 +10,11 @@ The default background is a simple blue/green gradient which will be familiar to
   * If you don't want to use the filters or a gradient background, use a simpler wallpaper, otherwise chat will be hard to read.
 
 ## Hosting
-You can upload your image to a channel in your own private Discord server if you have one. Otherwise imgur is an OK alternative. Note that Imgur may delete your image after a period of time.
+You can upload your image to a channel in your own private Discord server if you have one. Otherwise imgur is an OK alternative. Note that Imgur may delete your image after a period of time.  
+The default background can be found in the `#background-repo` channel in the Fluent Discord server.
 
 ## Links
-* [Fluent Discord server](https://discord.gg/ZYrCacRuez) - See `#background-repo` for backgrounds in Windows 11
+* [Fluent Discord server](https://discord.gg/ZYrCacRuez) - See `#background-repo` for backgrounds in Windows 11.
 * [Microsoft Design Wallpapers](https://wallpapers.microsoft.design/) - A collection of wallpapers used in some of Microsoft's recent marketing materials.
   * Some of the 'Surface' wallpapers may work well with low amounts of blur (like 10px - 30px) or even without any.
   * Note that some of the files are huge. Compressed versions can be found in the Fluent Discord server.
