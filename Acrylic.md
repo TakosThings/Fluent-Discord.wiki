@@ -13,6 +13,22 @@ The default background is a simple blue/green gradient which will be familiar to
 You can upload your image to a channel in your own private Discord server if you have one. Otherwise imgur is an OK alternative. Note that Imgur may delete your image after a period of time.  
 The default background can be found in the `#background-repo` channel in the Fluent Discord server.
 
+## Bing Daily Wallpaper
+You can use the below URL to use the Bing Daily Wallpaper. This service is by [TimothyYe](https://github.com/TimothyYe/bing-wallpaper).
+```
+https://bing.biturl.top/?resolution=1920&format=image&index=0&mkt=en-UK
+```
+You can change the locale (at the end of the URL) to any of the following:
+```
+ de-DE
+ en-AU
+ en-CA
+ en-NZ
+ en-UK
+ en-US
+ ja-JP
+```
+
 ## Links
 * [Fluent Discord server](https://discord.gg/ZYrCacRuez) - See `#background-repo` for backgrounds in Windows 11.
 * [Microsoft Design Wallpapers](https://wallpapers.microsoft.design/) - A collection of wallpapers used in some of Microsoft's recent marketing materials.
