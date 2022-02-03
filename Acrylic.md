@@ -21,13 +21,14 @@ https://bing.biturl.top/?resolution=1920&format=image&index=0&mkt=en-UK
 ```
 You can change the locale (at the end of the URL) to any of the following:
 ```
- de-DE
- en-AU
- en-CA
- en-NZ
- en-UK
- en-US
- ja-JP
+zh-CN
+de-DE
+en-AU
+en-CA
+en-NZ
+en-UK
+en-US
+ja-JP
 ```
 
 ## Links
