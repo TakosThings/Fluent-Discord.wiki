@@ -1,5 +1,5 @@
 ## Accent colour
-See [[accent]]
+Variables for the Windows accent colours are available on the [Colour Selector](https://takosthings.github.io/Fluent-Discord/color.html) site.
 
 ## Acrylic
 See [[acrylic]]
