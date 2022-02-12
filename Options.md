@@ -4,14 +4,35 @@ Variables for the Windows accent colours are available on the [Colour Selector](
 ## Acrylic
 See [[acrylic]]
 
+### Acrylic background
+* **Variable**: `--fluent-acrylic-background`
+* **Default**: `https://cdn.discordapp.com/attachments/862716886067445820/873634258118397972/blue_teal_purple_gradient.jpg`
+* **Expected values**: Any URL to an image.
+
+### Acrylic background blur
+* **Variable**: `--fluent-acrylic-background-blur`
+* **Default**: `unset`
+* **Expected values**: Any number from `1px` to `240px`
+
+Adjusts the blur amount on the acrylic background. You **must** read the warnings on [[acrylic]].
+
 ## Guild icon size
-Adjusts the size of the server icons. The default value is `24px`. You do no need to specify a height value, as is is calculated automatically so icons are always square.  
-Change the value in the CSS file in the options section. The maximum value is 48px, however values above 30px will start to overlap the unread messages pills.
+* **Variable**: `--fluent-guilds-icon-size`
+* **Default**: `24px`
+* **Expected values**: Any number from `1px` to `48px`
+
+Adjusts the size of the server icons. The maximum size is `48px`, however values above `30px` will start to overlap the unread messages pills.
 
 ## Chat box GIF button
-The chat box GIF button is hidden by default.  
-Remove `display: none` from the CSS file in the options section to show the GIF button.
+* **Variable**: `--fluent-chatbox-gif-button-visibility`
+* **Default**: `none`
+* **Expected values**: `none` or `block`
 
-## Chat box sticker button
-The chat box sticker button is hidden by default.  
-Remove `display: none` from the CSS file in the options section to show the stickers button.
+Changes the visibility of the GIF button in the chat box. This button is hidden by default and can be accessed via the emoji picker.
+
+## Chat box stickers button
+* **Variable**: `--fluent-chatbox-stickers-button-visibility`
+* **Default**: `none`
+* **Expected values**: `none` or `block`
+
+Changes the visibility of the stickers button in the chat box. This button is hidden by default and can be accessed via the emoji picker.
