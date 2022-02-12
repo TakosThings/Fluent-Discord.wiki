@@ -1,8 +1,8 @@
 The default background is a simple blue/green gradient which will be familiar to former Metro for Discord users. You can change the background, however you should be aware of the following:
 
 * For performance reasons the backdrop filter is disabled by default.
-* The default value of `32px` shouldn't cause much of a performance problem on fast computers, but low-end machines may struggle.  
-* `240px` is the 'technically correct' value for Fluent but it will definitely cause performance issues especially on low-end machines. This is just a downside of CSS.
+* A value of `32px` shouldn't cause much of a performance problem on fast computers, but low-end machines may struggle.  
+* `240px` is the 'technically correct' value for Fluent but it will definitely cause performance issues on low-end machines. This is just a downside of CSS.
   * Simpler wallpapers can use a much lower amount of blur
   * You can try combat this by turning on 'Enable Reduced Motion' in the Accessibility settings.
 
@@ -11,8 +11,8 @@ The default background is a simple blue/green gradient which will be familiar to
   * If you don't want to use the filters or a gradient background, use a simpler wallpaper, otherwise chat will be hard to read.
 
 ## Hosting
-You can upload your image to a channel in your own private Discord server if you have one. Otherwise imgur is an OK alternative. Note that Imgur may delete your image after a period of time.  
-The default background can be found in the `#background-repo` channel in the Fluent Discord server.
+You can upload your image to a channel in your own private Discord server if you have one. Imgur is an OK alternative. Note that Imgur may delete your image after a period of time.  
+The default background can be found in the `#background-repo` channel in the Fluent Discord server. Use the pinned messages to skip between sections.
 
 ## Bing Daily Wallpaper
 You can use the below URL to use the Bing Daily Wallpaper. This service is by [TimothyYe](https://github.com/TimothyYe/bing-wallpaper).
