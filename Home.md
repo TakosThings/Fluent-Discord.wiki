@@ -5,7 +5,6 @@ At this stage the theme is usable, but some parts of the Discord UI (mostly moda
 
 ## Pages on this wiki
 [[faq]] - Frequently Asked Questions  
-[[accent]] - Instructions on how to change the accent colour  
 [[acrylic]] - Instructions on how to change the background image, and some important information  
 [[developing]] - Resources to help with developing the theme  
 [[options]] - Extended version of the options section in the CSS file
