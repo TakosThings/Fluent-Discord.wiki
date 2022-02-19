@@ -8,11 +8,11 @@ The default background is a simple blue/green gradient which will be familiar to
 
 * If you can't use the filters try these tips:
   * A good work-around is to find a gradient background image with a similar colour profile to the wallpaper you would ordinarily use (see links section below).
-  * If you don't want to use the filters or a gradient background, use a simpler wallpaper, otherwise chat will be hard to read.
+  * If you don't want to use the filters or a gradient image, use a simpler wallpaper, otherwise chat will be hard to read.
 
 ## Hosting
 You can upload your image to a channel in your own private Discord server if you have one. Imgur is an OK alternative. Note that Imgur may delete your image after a period of time.  
-The default background can be found in the `#background-repo` channel in the Fluent Discord server. Use the pinned messages to skip between sections.
+The default background can be found in the `#wallpaper-repo` channel in the Fluent Discord server. Use the pinned messages to skip between sections.
 
 ## Bing Daily Wallpaper
 You can use the below URL to use the Bing Daily Wallpaper. This service is by [TimothyYe](https://github.com/TimothyYe/bing-wallpaper).
@@ -32,7 +32,7 @@ ja-JP
 ```
 
 ## Links
-* [Fluent Discord server](https://discord.gg/ZYrCacRuez) - See `#background-repo` for backgrounds in Windows 11.
+* [Fluent Discord server](https://discord.gg/ZYrCacRuez) - See `#wallpaper-repo` for wallpapers in Windows 11.
 * [Microsoft Design Wallpapers](https://wallpapers.microsoft.design/) - A collection of wallpapers used in some of Microsoft's recent marketing materials.
   * Some of the 'Surface' wallpapers may work well with low amounts of blur (like 10px - 30px) or even without any.
   * Note that some of the files are huge. Compressed versions can be found in the Fluent Discord server.
