@@ -1,6 +1,13 @@
 ## Accent colour
 Variables for the Windows accent colours are available on the [Colour Selector](https://takosthings.github.io/Fluent-Discord/color.html) site.
 
+### Text on accent colour
+* **Variable**: `--fluent-text-on-accent-color`
+* **Default**: `0, 0, 0`
+* **Expected values**: Colour in RGB format.
+
+Changes the colour of text when displayed on top of your accent colour (eg. 'primary buttons'). In most cases you'll want either `0, 0, 0` (black) or `255, 255, 255` (white).
+
 ## Acrylic
 See [[acrylic]]
 
