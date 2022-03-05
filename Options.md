@@ -20,17 +20,17 @@ Replace the URL with a link to your own image, a solid colour or a CSS gradient.
 
 ### Acrylic background blur
 * **Variable**: `--fluent-acrylic-background-blur`
-* **Default**: `0px`
+* **Default**: `24px`
 * **Expected value**: Any number from `1px` to `240px`
 
 Adjusts the blur amount on the acrylic background. You **must** read the warnings on [[acrylic]].
 
-### Acrylic background saturation
-* **Variable**: `--fluent-acrylic-background-saturation`
-* **Default**: `100%`
-* **Expected value**: Any number from `0%`
+### Acrylic background dimness
+* **Variable**: `--fluent-acrylic-background-dimness`
+* **Default**: `75%`
+* **Expected value**: Any number between `0%` and `100%`
 
-Increase this number to help boost colours through the background blur if you are using it. `0%` will give you a black and white image. `100%` give you normal colours. Anything above `100%` will increase how vivid or intense colours are.
+Lower values will reveal more of your background. For most images the default value will work well. Decrease this value if your background is darker and you want to see more details.
 
 ## Guild icon size
 * **Variable**: `--fluent-guilds-icon-size`
