@@ -17,7 +17,7 @@ The default background can be found in the `#wallpaper-repo` channel in the Flue
 ## Bing Daily Wallpaper
 You can use the below URL to use the Bing Daily Wallpaper. This service is by [TimothyYe](https://github.com/TimothyYe/bing-wallpaper).
 ```
-https://bing.biturl.top/?resolution=1920&format=image&index=0&mkt=en-UK
+https://bing.biturl.top/?resolution=1920&format=image&index=0&mkt=en-NZ
 ```
 You can change the locale (at the end of the URL) to any of the following:
 ```
@@ -26,7 +26,6 @@ de-DE
 en-AU
 en-CA
 en-NZ
-en-UK
 en-US
 ja-JP
 ```
