@@ -1,0 +1,15 @@
+This is a list of plugins which have compatibility patches included. Almost all other plugins will work correctly, but might not match the overall theme.
+
+You may ask for a plugin patch to be added by opening a [request](https://github.com/TakosThings/Fluent-Discord/issues/new?assignees=&labels=better+discord%2Cplugin+compatibility&template=plugin_compat.yml&title=Plugin+name+here).
+
+## Compatible
+* [MemberCount](https://betterdiscord.app/plugin/MemberCount)
+* [GameActivityToggle](https://betterdiscord.app/plugin/GameActivityToggle)
+* [SpotifyControls](https://betterdiscord.app/plugin/SpotifyControls)
+* [ThemeRepo](https://betterdiscord.app/plugin/ThemeRepo)
+* [PluginRepo](https://betterdiscord.app/plugin/PluginRepo)
+* [ReadAllNotificationsButton](https://betterdiscord.app/plugin/ReadAllNotificationsButton)
+* [FavoriteMedia](https://betterdiscord.app/plugin/FavoriteMedia)
+* [PersonalPins](https://betterdiscord.app/plugin/PersonalPins)
+* [ThemeSettings](https://betterdiscord.app/plugin/ThemeSettings)
+* [ShowSessions](https://betterdiscord.app/plugin/ShowSessions)
