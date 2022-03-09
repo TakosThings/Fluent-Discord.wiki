@@ -1,3 +1,8 @@
+## Where do I download the theme and what file do I download?
+Go to [releases](https://github.com/TakosThings/Fluent-Discord/releases/latest).
+* `Fluent-Discord-static.theme.css` - This is the complete compiled theme. You'll have to update manually after each release.
+* `Fluent-Discord.theme.css` - This file will automatically import the latest version of the theme for you
+
 ## How do I change the accent colour, and what do the numbers mean?
 This is explained on the [[options]] wiki page.
 
@@ -9,11 +14,8 @@ The usual caveats apply;
 * The link should usually end with a file extension eg. `.jpg` or `.png`
 * The image should be a reasonable size
 
-Read the [[acrylic]] wiki page which has some important information about performance.
+Read the [[acrylic]] wiki page for further info.
 
 ## How do I make the theme transparent?
 This isn't a feature of this theme.
 
-## How do I get the fonts if I'm not on Windows?
-Download them from [Microsoft Docs](https://docs.microsoft.com/en-gb/windows/apps/design/downloads/#fonts) and install them.  
-You only need to download 'Segoe UI Variable' and 'Segoe Fluent Icons'. 'Hololens icon font' is used by the theme, but only in one or two places so it isn't really required.
