@@ -23,7 +23,7 @@ Replace the URL with a link to your own image, a solid colour or a CSS gradient.
 * **Default**: `24px`
 * **Expected value**: Any number from `1px` to `240px`
 
-Adjusts the blur amount on the acrylic background. You **must** read the warnings on [[acrylic]].
+Adjusts the blur amount on the acrylic background. Note: Higher values may result in gray fringing around the edges of the background.
 
 ### Acrylic background dimness
 * **Variable**: `--fluent-acrylic-background-dimness`
