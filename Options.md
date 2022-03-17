@@ -13,7 +13,7 @@ See [[acrylic]]
 
 ### Acrylic background
 * **Variable**: `--fluent-acrylic-background`
-* **Default**: `url(https://cdn.discordapp.com/attachments/862716886067445820/873634258118397972/blue_teal_purple_gradient.jpg)`
+* **Default**: `url(https://cdn.discordapp.com/attachments/862716886067445820/887579790289297408/Captured_Motion_27.jpg)`
 * **Expected value**: Any URL to an image, a colour in HEX, RGB, or HSLA, or a CSS gradient.
 
 Replace the URL with a link to your own image, a solid colour or a CSS gradient.
