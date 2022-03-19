@@ -16,3 +16,6 @@ You may ask for a plugin patch to be added by opening a [request](https://github
 * [StatusEverywhere](https://betterdiscord.app/plugin/StatusEverywhere)
 * [InvisibleTyping](https://betterdiscord.app/plugin/InvisibleTyping)
 * [Translator](https://betterdiscord.app/plugin/Translator)
+
+## Incompatible
+* HorizontalServerList ('mini-theme')
