@@ -19,3 +19,7 @@ Read the [[acrylic]] wiki page for further info.
 ## How do I make the theme transparent?
 This isn't a feature of this theme.
 
+## Why don't I get the fluent icons?
+You're probably using Discord in a language other than English.
+
+To do icon replacements the theme has to look for specific strings in accessibility tags which are translated depending on the selected language.
