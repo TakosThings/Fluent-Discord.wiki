@@ -19,7 +19,6 @@ ja-JP
 ```
 
 ## Links
-* [Fluent Discord server](https://discord.gg/ZYrCacRuez) - See `#wallpaper-repo` for wallpapers in Windows 11.
 * [Microsoft Design Wallpapers](https://wallpapers.microsoft.design/) - A collection of wallpapers used in some of Microsoft's recent marketing materials.
   * Some of the 'Surface' wallpapers may work well with low amounts of blur (like 10px - 30px) or even without any.
   * Note that some of the files are huge. Compressed versions can be found in the Fluent Discord server.
