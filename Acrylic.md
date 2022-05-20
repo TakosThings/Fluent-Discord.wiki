@@ -1,5 +1,5 @@
 ## Hosting
-You can upload your image to a channel in your own private Discord server if you have one. Imgur is an OK alternative. Note that Imgur may delete your image after a period of time.  
+You can upload your image to a channel in your own private Discord server if you have one. Imgur is an OK alternative, but your image might be deleted after a few months.  
 The default background can be found in the `#wallpaper-repo` channel in the Fluent Discord server. Use the pinned messages to skip between sections.
 
 ## Bing Daily Wallpaper
