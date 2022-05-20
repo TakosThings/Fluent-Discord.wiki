@@ -1,7 +1,11 @@
-## Where do I download the theme and what file do I download?
-Go to [releases](https://github.com/TakosThings/Fluent-Discord/releases/latest).
+## Where do I download the theme and what file do I download?  
+**Option 1**  
+Download from the [BetterDiscord site](https://betterdiscord.app/theme/Fluent%20Discord). This one will automatically update with new releases.
+
+**Option 2**  
+Download from [releases](https://github.com/TakosThings/Fluent-Discord/releases/latest) and select one of the following:
 * `Fluent-Discord-static.theme.css` - This is the complete compiled theme. You'll have to update manually after each release.
-* `Fluent-Discord.theme.css` - This file will automatically import the latest version of the theme for you
+* `Fluent-Discord.theme.css` - This file will automatically update with new releases.
 
 ## How do I change the accent colour, and what do the numbers mean?
 Go to the [Colour Selector](https://takosthings.github.io/Fluent-Discord/color.html) and select your accent colour from the grid. Then copy the values provided into your CSS file.
