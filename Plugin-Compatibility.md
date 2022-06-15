@@ -17,6 +17,9 @@ You may ask for a plugin patch to be added by opening a [request](https://github
 * [InvisibleTyping](https://betterdiscord.app/plugin/InvisibleTyping)
 * [Translator](https://betterdiscord.app/plugin/Translator)
 * [BetterInvites](https://betterdiscord.app/plugin/BetterInvites)
+* [SubtleDevicePrompt](https://betterdiscord.app/plugin/SubtleDevicePrompt)
+* [CollapsibleUI](https://betterdiscord.app/plugin/CollapsibleUI)
+* [ChannelDms](https://betterdiscord.app/plugin/ChannelDms)
 
 ## Incompatible
 * HorizontalServerList ('mini-theme')
