@@ -39,16 +39,9 @@ Lower values will reveal more of your background. For most images the default va
 
 Adjusts the size of the server icons. The maximum size is `48px`, however values above `30px` will start to overlap the unread messages pills.
 
-## Chat box GIF button
-* **Variable**: `--fluent-chatbox-gif-button-visibility`
+## Chat box activity button
+* **Variable**: `--fluent-chatbox-activity-button-visibility`
 * **Default**: `none`
 * **Expected value**: `none` or `block`
 
-Changes the visibility of the GIF button in the chat box. This button is hidden by default and can be accessed via the emoji picker.
-
-## Chat box stickers button
-* **Variable**: `--fluent-chatbox-stickers-button-visibility`
-* **Default**: `none`
-* **Expected value**: `none` or `block`
-
-Changes the visibility of the stickers button in the chat box. This button is hidden by default and can be accessed via the emoji picker.
+Changes the visibility of the activity button in the chat box. This button is hidden by default and can be accessed from the RTC box instead.
