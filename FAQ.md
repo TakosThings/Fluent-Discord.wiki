@@ -28,5 +28,5 @@ You're probably using Discord in a language other than English.
 
 To do icon replacements the theme has to look for specific strings in accessibility tags which are translated depending on the selected language.
 
-## Why are the server icons small
+## Why are the server icons small?
 The Windows UI toolkit is followed as closely as possible for the theme design. You can increase the icon size (up to ~30px) in the [options](https://github.com/TakosThings/Fluent-Discord/wiki/Options#guild-icon-size).
