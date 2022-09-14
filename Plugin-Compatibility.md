@@ -1,4 +1,4 @@
-This is a list of plugins which have compatibility patches included. Almost all other plugins will work correctly, but might not match the overall theme.
+This is a list of plugins which have compatibility patches included. Almost all plugins should work correctly out of the box, but might not match the overall theme.
 
 You may ask for a plugin patch to be added by opening a [request](https://github.com/TakosThings/Fluent-Discord/issues/new?assignees=&labels=better+discord%2Cplugin+compatibility&template=plugin_compat.yml&title=Plugin+name+here).
 
@@ -20,6 +20,7 @@ You may ask for a plugin patch to be added by opening a [request](https://github
 * [SubtleDevicePrompt](https://betterdiscord.app/plugin/SubtleDevicePrompt)
 * [CollapsibleUI](https://betterdiscord.app/plugin/CollapsibleUI)
 * [ChannelDms](https://betterdiscord.app/plugin/ChannelDms)
+* [SettingsModal](https://betterdiscord.app/theme/SettingsModal) - ('mini-theme', partial compatibility)
 
 ## Incompatible
 * HorizontalServerList ('mini-theme')
