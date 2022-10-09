@@ -38,10 +38,3 @@ Lower values will reveal more of your background. For most images the default va
 * **Expected value**: Any number from `1px` to `48px`
 
 Adjusts the size of the server icons. The maximum size is `48px`, however values above `30px` will start to overlap the unread messages pills.
-
-## Chat box activity button
-* **Variable**: `--fluent-chatbox-activity-button-visibility`
-* **Default**: `none`
-* **Expected value**: `none` or `block`
-
-Changes the visibility of the activity button in the chat box. This button is hidden by default and can be accessed from the RTC box instead.
