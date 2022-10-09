@@ -1,5 +1,6 @@
 ## Accent colour
-Variables for the Windows accent colours are available on the [Colour Selector](https://takosthings.github.io/Fluent-Discord/color.html) site.
+### Accent hue sat and Accent lightness
+This option is advanced. Use the [Colour Selector](https://takosthings.github.io/Fluent-Discord/color.html) site.
 
 ### Text on accent colour
 * **Variable**: `--fluent-text-on-accent-color`
