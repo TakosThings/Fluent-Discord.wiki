@@ -20,6 +20,9 @@ The usual caveats apply;
 
 Read the [[acrylic]] wiki page for further info.
 
+## Light mode?
+This probably won't be worked on any time soon due to time constraints.
+
 ## How do I make the theme transparent?
 This isn't a feature of this theme.
 
@@ -28,5 +31,5 @@ You're probably using Discord in a language other than English.
 
 To do icon replacements the theme has to look for specific strings in accessibility tags which are translated depending on the selected language.
 
-## Why are the server icons small?
-The Windows UI toolkit is followed as closely as possible for the theme design. You can increase the icon size (up to ~30px) in the [options](https://github.com/TakosThings/Fluent-Discord/wiki/Options#guild-icon-size).
+## Can I make the server icons bigger?
+You can increase the icon size (up to ~30px) in the [options](https://github.com/TakosThings/Fluent-Discord/wiki/Options#guild-icon-size).
