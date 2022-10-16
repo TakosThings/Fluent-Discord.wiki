@@ -33,6 +33,13 @@ Adjusts the blur amount on the acrylic background. Note: Higher values may resul
 
 Lower values will reveal more of your background. For most images the default value will work well. Decrease this value if your background is darker and you want to see more details.
 
+### Acrylic background saturate
+* **Variable**: `--fluent-acrylic-background-saturate`
+* **Default**: `140%`
+* **Expected value**: Any number above`0%`
+
+There are a range of options here. `0%` is grayscale, `100%` is the 'baseline', anything above `100%` will increase the saturation of the image i.e. colours are boosted.
+
 ## Guild icon size
 * **Variable**: `--fluent-guilds-icon-size`
 * **Default**: `24px`
