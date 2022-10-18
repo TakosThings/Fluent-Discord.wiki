@@ -11,7 +11,7 @@ You may ask for a plugin patch to be added by opening a [request](https://github
 * [ReadAllNotificationsButton](https://betterdiscord.app/plugin/ReadAllNotificationsButton)
 * [FavoriteMedia](https://betterdiscord.app/plugin/FavoriteMedia)
 * [PersonalPins](https://betterdiscord.app/plugin/PersonalPins)
-* [ThemeSettings](https://betterdiscord.app/plugin/ThemeSettings)
+* ~~ThemeSettings~~ - Removed in v1.5.6
 * [ShowSessions](https://betterdiscord.app/plugin/ShowSessions)
 * [StatusEverywhere](https://betterdiscord.app/plugin/StatusEverywhere)
 * [InvisibleTyping](https://betterdiscord.app/plugin/InvisibleTyping)
