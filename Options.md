@@ -46,3 +46,13 @@ There are a range of options here. `0%` is grayscale, `100%` is the 'baseline', 
 * **Expected value**: Any number from `1px` to `48px`
 
 Adjusts the size of the server icons. The maximum size is `48px`, however values above `30px` will start to overlap the unread messages pills.
+
+## Chat line maximum width
+ℹ This option is not in a public release yet. It will be introduced in version v1.7.6
+* **Variable**: `--fluent-chat-line-max-width`
+* **Default**: `unset`
+* **Expected value**: `70ch`
+
+This option sets the maximum with of a line of text and can help improve chat readability if you struggle reading long lines of text.  
+The `ch` unit is equal to the width of the character '0' (zero). A value of `60ch` to `80ch` is generally best for readability.  
+**Note:** This will also affect the width of codeblocks which may be undesirable for some.
