@@ -33,3 +33,6 @@ To do icon replacements the theme has to look for specific strings in accessibil
 
 ## Can I make the server icons bigger?
 You can increase the icon size (up to ~30px) in the [options](https://github.com/TakosThings/Fluent-Discord/wiki/Options#guild-icon-size).
+
+## User profiles with light backgrounds
+Try enabling *Sync profile themes* in Accessibility settings
