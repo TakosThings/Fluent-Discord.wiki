@@ -43,6 +43,25 @@ There are a range of options here. `0%` is grayscale, `100%` is the 'baseline', 
 ## Guild icon size
 * **Variable**: `--fluent-guilds-icon-size`
 * **Default**: `24px`
-* **Expected value**: Any number from `1px` to `48px`
+* **Expected value**: Minimum of `24px`, maximum of `48px`
 
 Adjusts the size of the server icons. The maximum size is `48px`, however values above `30px` will start to overlap the unread messages pills.
+
+---
+ℹ The Below options are not available yet, but will be added in a future release
+## Guilds
+### Guild icon size
+* **Variable**: `--fluent-guilds-width`
+* **Default**: `48px`
+* **Expected value**: Any number from `48px`
+
+Adjusts the width of the server list. The default value is correct to the Fluent design guidelines.  
+**Note:** The value should be divisible by 4.
+
+### Guild icon size
+* **Variable**: `--fluent-guilds-icon-size`
+* **Default**: `calc(var(--fluent-guilds-width) / 2)`
+* **Expected value**: At least `24px`, but not higher than the value of `--fluent-guilds-width`
+
+The default `calc()` function will calculate the width of the server list and make the icons _half_ that size. If you want to adjust the icon sizes independently you should remove the default value and specify a size in `px`.  
+**Note:** The value should be at least `24px`, and should be divisible by 4.
