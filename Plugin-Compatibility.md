@@ -19,11 +19,12 @@ You may ask for a plugin patch to be added by opening a [request](https://github
 * [SubtleDevicePrompt](https://betterdiscord.app/plugin/SubtleDevicePrompt)
 * [CollapsibleUI](https://betterdiscord.app/plugin/CollapsibleUI)
 * [ChannelDms](https://betterdiscord.app/plugin/ChannelDms)
-* [SettingsModal](https://betterdiscord.app/theme/SettingsModal) - ('mini-theme', partial compatibility)
-* [StaffTag](https://betterdiscord.app/plugin/StaffTag) - (partial compatibility, see [#180](https://github.com/TakosThings/Fluent-Discord/issues/180#issuecomment-1246955591))
+* [SettingsModal](https://betterdiscord.app/theme/SettingsModal) - 'mini-theme', partial compatibility
+* [StaffTag](https://betterdiscord.app/plugin/StaffTag) - partial compatibility, see [#180](https://github.com/TakosThings/Fluent-Discord/issues/180#issuecomment-1246955591)
+* [CallTimeCounter](https://betterdiscord.app/plugin/CallTimeCounter) - partial compatibility, timer will appear to be slightly too large for the RTC container
 
 ## Incompatible
-* HorizontalServerList ('mini-theme')
+* HorizontalServerList - 'mini-theme'
 
 ## Removed
-* ~~ThemeSettings~~ - Removed in v1.5.6
+* ThemeSettings - Removed in v1.5.6, plugin was discontinued
