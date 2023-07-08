@@ -20,7 +20,7 @@ You may ask for a plugin patch to be added by opening a [request](https://github
 * [CollapsibleUI](https://betterdiscord.app/plugin/CollapsibleUI)
 * [ChannelDms](https://betterdiscord.app/plugin/ChannelDms)
 * [SettingsModal](https://betterdiscord.app/theme/SettingsModal) - 'mini-theme', partial compatibility
-* [StaffTag](https://betterdiscord.app/plugin/StaffTag) - partial compatibility, see [#180](https://github.com/TakosThings/Fluent-Discord/issues/180#issuecomment-1246955591)
+* [StaffTag](https://betterdiscord.app/plugin/StaffTag)
 * [CallTimeCounter](https://betterdiscord.app/plugin/CallTimeCounter) - partial compatibility, timer will appear to be slightly too large for the RTC container
 
 ## Incompatible
