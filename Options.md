@@ -43,6 +43,6 @@ There are a range of options here. `0%` is grayscale, `100%` is the 'baseline', 
 ## Guild icon size
 * **Variable**: `--fluent-guilds-icon-size`
 * **Default**: `24px`
-* **Expected value**: Minimum of `24px`, maximum of `48px`
+* **Expected value**: Minimum of `24px`, maximum of `30px`
 
-Adjusts the size of the server icons. The maximum size is `48px`, however values above `30px` will start to overlap the unread messages pills.
+Adjusts the size of the server icons. The maximum practical size is `30px` before the image starts to overlap the unread/selected pills.
