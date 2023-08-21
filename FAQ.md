@@ -36,3 +36,18 @@ You can increase the icon size (up to ~30px) in the [options](https://github.com
 
 ## User profiles with light backgrounds
 Try enabling *Sync profile themes* in Accessibility settings
+
+## Unnecessary features
+### Family Centre
+Users over 18 can turn off the Family Centre tab shown in the DMs list.
+1. Go to User Settings > Family Centre > Settings
+1. Turn off 'Enable Family Centre Tab'
+
+### Themes
+Colour themes are not supported (for obvious reasons)
+
+### BD: Transparency
+Transparency isn't supported on this theme. Window snapping will also stop working properly when enabled.
+1. Go to User Settings > BetterDiscord Settings > Window Preferences
+1. Turn off 'Enable Transparency'
+1. Restart Discord for changes to take effect
