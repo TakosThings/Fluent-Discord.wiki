@@ -37,6 +37,15 @@ You can increase the icon size (up to ~30px) in the [options](https://github.com
 ## User profiles with light backgrounds
 Try enabling *Sync profile themes* in Accessibility settings
 
+## Missing icons in context menus
+These general rules apply to icons
+* An icon will only be used for one purpose
+* The same icon will almost never be repeated in the same menu
+* Sub menus generally will not have an icon
+* Where a suitable icon is not available, a placeholder icon (`\E9CE` - Unknown) will be used and `visibility: hidden` will be set to ensure indenting is uniform with other options
+
+Exceptions should be noted in a CSS comment
+
 ## Unnecessary features
 ### Family Centre
 Users over 18 can turn off the Family Centre tab shown in the DMs list.
