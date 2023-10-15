@@ -36,6 +36,9 @@ The structure of the guilds list is needlessly complex which prevents exposing f
 
 See [options](https://github.com/TakosThings/Fluent-Discord/wiki/Options#guild-icon-size).
 
+## Where are the server banners?
+The location of the banners doesn't work with the theme so they are intentionally hidden. There won't be an option to show server banners.
+
 ## User profiles with light backgrounds
 Try enabling *Sync profile themes* in Accessibility settings
 
