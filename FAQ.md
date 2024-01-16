@@ -21,7 +21,7 @@ The usual caveats apply;
 Read the [[acrylic]] wiki page for further info.
 
 ## Light mode?
-This probably won't be worked on any time soon due to time constraints.
+Implementing this would require a significant re-work of the whole theme. This won't be worked on due to time constraints (and lack of interest).
 
 ## How do I make the theme transparent?
 This isn't a feature of this theme.
