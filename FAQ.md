@@ -50,6 +50,11 @@ These general rules apply to icons
 
 See also [CONTRIBUTING.md](https://github.com/TakosThings/Fluent-Discord/blob/develop/.github/CONTRIBUTING.md#icon-usage)
 
+## When will X mod be supported?
+Also: support requests for plugins on other mods
+
+I likely won't be adding support for mods other than BetterDiscord right now due to limited time (and partly lack of interest).
+
 ## Unnecessary features
 ### Family Centre
 Users over 18 can turn off the Family Centre tab shown in the DMs list.
