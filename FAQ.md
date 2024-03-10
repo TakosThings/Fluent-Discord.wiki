@@ -11,7 +11,7 @@ Download from [releases](https://github.com/TakosThings/Fluent-Discord/releases/
 Go to the [Colour Selector](https://takosthings.github.io/Fluent-Discord/color.html) and select your accent colour from the grid. Then copy the values provided into your CSS file.
 
 ## How do I use my own background image?
-You have to upload a copy of the background, and change the background link in the CSS file. You can use your own private Discord server or a site like imgur to host the image.
+You have to upload a copy of the background, and change the background link in the CSS file. Discord embed links expire after a certain amount of time. Use a site like imgur to host the image instead.
 
 The usual caveats apply;
 * The link must start with `https://`
