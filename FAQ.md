@@ -47,9 +47,8 @@ These general rules apply to icons
 * An icon will only be used for one purpose
 * The same icon will almost never be repeated in the same menu
 * Sub menus generally will not have an icon
-* Where a suitable icon is not available, a placeholder icon (`\E9CE` - Unknown) will be used and `visibility: hidden` will be set to ensure indenting is uniform with other options
 
-Exceptions should be noted in a CSS comment
+See also [CONTRIBUTING.md](https://github.com/TakosThings/Fluent-Discord/blob/develop/.github/CONTRIBUTING.md#icon-usage)
 
 ## Unnecessary features
 ### Family Centre
