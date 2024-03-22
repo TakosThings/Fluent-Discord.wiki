@@ -16,6 +16,7 @@ You may ask for a plugin patch to be added by opening a [request](https://github
 * [SettingsModal](https://betterdiscord.app/theme/SettingsModal) - 'mini-theme', partial compatibility
 * [StaffTag](https://betterdiscord.app/plugin/StaffTag)
 * [CallTimeCounter](https://betterdiscord.app/plugin/CallTimeCounter)
+* [CharCounter](https://betterdiscord.app/plugin/CharCounter)
 
 ## Incompatible
 * HorizontalServerList - 'mini-theme'
