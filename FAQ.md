@@ -61,8 +61,11 @@ Users over 18 can turn off the Family Centre tab shown in the DMs list.
 1. Go to User Settings > Family Centre > Settings
 1. Turn off 'Enable Family Centre Tab'
 
-### Themes
-Colour themes are not supported (for obvious reasons)
+### Nitro Themes
+Colour themes are (obviously) not supported. You should have the dark theme selected when using Fluent Discord.
+
+### In-app Icon
+Other In-app icons are not supported. You should have the "Blurple (Default)" option selected.
 
 ### BD: Transparency
 Transparency isn't supported on this theme. Window snapping will also stop working properly when enabled.
