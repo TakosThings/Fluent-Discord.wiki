@@ -14,7 +14,7 @@ See [[acrylic]]
 
 ### Acrylic background
 * **Variable**: `--fluent-acrylic-background`
-* **Default**: `url(https://cdn.discordapp.com/attachments/862716886067445820/887579790289297408/Captured_Motion_27.jpg)`
+* **Default**: `url(https://takosthings.github.io/Fluent-Discord/img/Captured_Motion_27.jpg)`
 * **Expected value**: Any URL to an image, a colour in HEX, RGB, or HSLA, or a CSS gradient.
 
 Replace the URL with a link to your own image, a solid colour or a CSS gradient.
@@ -46,3 +46,10 @@ There are a range of options here. `0%` is grayscale, `100%` is the 'baseline', 
 * **Expected value**: Minimum of `24px`, maximum of `30px`
 
 Adjusts the size of the server icons. The maximum practical size is `30px` before the image starts to overlap the unread/selected pills.
+
+## Show avatar decorations
+* **Variable**: `--fluent-show-avatar-decorations`
+* **Default**: `none`
+* **Expected value**: `block` or `none`
+
+Set to `none` to _hide_ all avatar decorations. Set to `block` to _show_ all avatar decorations.
