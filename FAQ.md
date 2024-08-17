@@ -58,7 +58,8 @@ I likely won't be adding support for mods other than BetterDiscord right now due
 ## Theme Keeps Breaking
 There can be a few reasons for this
 * A/B tests - where half or a small group of users receive an update for testing and the others don't.
-* You're using the PTB or Canary client  
+* You're using the PTB or Canary client
+
 The best fix is to use the stable Discord client (ie. not PTB or Canary).
 
 ## Unnecessary features
