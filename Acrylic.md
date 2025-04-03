@@ -1,22 +1,29 @@
 ## Hosting
-Discord cannot be used to host the background image because links to image embeds expire after a certain amount of time. Use a site like Imgur instead to host the image. Imgur may also delete the image after a few months.
-
-The default background can be found in the `#wallpaper-repo` channel in the Fluent Discord server. Use the pinned messages to skip between sections.
+Discord cannot be used to host the background image because links to image embeds expire after a certain amount of time. Sites like Imgur may be used host the image but they usually delete them after a few months.
 
 ## Bing Daily Wallpaper
-You can use the below URL to use the Bing Daily Wallpaper. This service is by [TimothyYe](https://github.com/TimothyYe/bing-wallpaper).
+You can use the below URL to use the Bing Daily Wallpaper. This is maintained by [TimothyYe](https://github.com/TimothyYe/bing-wallpaper).
 ```
 https://bing.biturl.top/?resolution=1920&format=image&index=0&mkt=en-NZ
 ```
-You can change the locale (at the end of the URL) to any of the following:
+You can change the locale (at the end of the URL) to any of the codes below:
 ```
-zh-CN
-de-DE
-en-AU
-en-CA
-en-NZ
-en-US
-ja-JP
+de-DE   (Germany)
+en-AU   (Australia)
+en-CA   (Canada (English))
+en-GB   (UK)
+en-IN   (India)
+en-NZ   (New Zealand)
+en-US   (US)
+en-ROW  (Rest-Of-World)
+es-ES   (Spain)
+fr-CA   (Canada (French))
+fr-FR   (France)
+it-IT   (Italy)
+ja-JP   (Japan)
+pt-BR   (Brazil)
+random  (Random region)
+zh-CN   (China)
 ```
 
 ## Links
