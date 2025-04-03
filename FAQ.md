@@ -1,11 +1,7 @@
 ## Where do I download the theme and what file do I download?  
-**Option 1**  
-Download from the [BetterDiscord site](https://betterdiscord.app/theme/Fluent%20Discord). This one will automatically update with new releases.
-
-**Option 2**  
 Download from [releases](https://github.com/TakosThings/Fluent-Discord/releases/latest) and select one of the following:
-* `Fluent-Discord-static.theme.css` - This is the complete compiled theme. You'll have to update manually after each release.
 * `Fluent-Discord.theme.css` - This file will automatically update with new releases.
+* `Fluent-Discord-static.theme.css` - This is the complete compiled theme. You'll have to update manually after each release.
 
 ## How do I change the accent colour, and what do the numbers mean?
 Go to the [Colour Selector](https://takosthings.github.io/Fluent-Discord/color.html) and select your accent colour from the grid. Then copy the values provided into your CSS file.
@@ -15,8 +11,8 @@ You have to upload a copy of the background, and change the background link in t
 
 The usual caveats apply;
 * The link must start with `https://`
-* The link should usually end with a file extension eg. `.jpg` or `.png`
-* The image should be a reasonable size
+* The link should usually end with a file extension like `.jpg` or `.png`
+* The image should be a reasonable size (near your screen resolution)
 
 Read the [[acrylic]] wiki page for further info.
 
@@ -53,14 +49,12 @@ See also [CONTRIBUTING.md](https://github.com/TakosThings/Fluent-Discord/blob/de
 ## When will X mod be supported?
 Also: support requests for plugins on other mods
 
-I likely won't be adding support for mods other than BetterDiscord right now due to limited time (and partly lack of interest).
+I won't be adding support due to lack of time and interest.
 
 ## Theme Keeps Breaking
 There can be a few reasons for this
-* A/B tests - where half or a small group of users receive an update for testing and the others don't.
-* You're using the PTB or Canary client
-
-The best fix is to use the stable Discord client (ie. not PTB or Canary).
+* A/B tests - where small group of Discord users receive an update for testing and the others don't. There's usually nothing that can be done about this.
+* You're using the PTB or Canary client. The best fix is to use the stable Discord client (no need to beta test someone's software unless you're being paid to!)
 
 ## Unnecessary features
 ### Family Centre
@@ -69,13 +63,20 @@ Users over 18 can turn off the Family Centre tab shown in the DMs list.
 1. Turn off 'Enable Family Centre Tab'
 
 ### Nitro Themes
-Colour themes are (obviously) not supported. You should have the dark theme selected when using Fluent Discord.
+Colour themes are (obviously) not supported. You should have the "Dark" theme selected (not "Ash" or "Onyx") when using Fluent Discord.
 
 ### In-app Icon
 Other In-app icons are not supported. You should have the "Blurple (Default)" option selected.
 
-### BD: Transparency
+### Transparency
 Transparency isn't supported on this theme. Window snapping will also stop working properly when enabled.
+
+**For BetterDiscord:**
 1. Go to User Settings > BetterDiscord Settings > Window Preferences
 1. Turn off 'Enable Transparency'
+1. Restart Discord for changes to take effect
+
+**For Vencord**
+1. Go to User Settings > Vencord
+1. Turn off 'Enable Window Transparency'
 1. Restart Discord for changes to take effect
