@@ -5,13 +5,13 @@ Most info is contained in [CONTRIBUTING.md](https://github.com/TakosThings/Fluen
 
 ## Useful Tools
 These are some of the tools I use frequently. Vaguely ranked from most useful.
-* [Windows UI Figma toolkit](https://www.figma.com/community/file/989931624019688277) - This is the primary source for almost everything on the theme. Extremely useful for finding which materials to use and sizing and positioning.
-* [Character Map UWP](https://www.microsoft.com/en-nz/p/character-map-uwp/9wzdncrdxf41?cid=storebadge&ocid=badge&rtc=1&activetab=pivot:overviewtab) Windows Store app - Easily search and preview all the icons available in the icon fonts. Some icons also have alternative names to help with finding the correct icon. Ensure you select 'Segoe Fluent Icon' (not Segoe MDL2 Assets).
+* [Windows UI Figma toolkit](https://www.figma.com/community/file/1440832812269040007/windows-ui-kit) - This is the primary source for almost everything on the theme. Extremely useful for finding which materials to use and sizing and positioning.
+* [Character Map UWP](https://www.microsoft.com/en-nz/p/character-map-uwp/9wzdncrdxf41?cid=storebadge&ocid=badge&rtc=1&activetab=pivot:overviewtab) Microsoft Store app - Easily search and preview all the icons available in the icon fonts. Some icons also have alternative names to help with finding the correct icon. Ensure you select 'Segoe Fluent Icon' (not Segoe MDL2 Assets).
 * [Segoe Fluent Icons font](https://docs.microsoft.com/en-nz/windows/apps/design/style/segoe-fluent-icons-font) on MS Docs - Like above, but worse.
 * [Design toolkits and samples for Windows apps](https://docs.microsoft.com/en-nz/windows/apps/design/downloads/) on Microsoft Docs - This page is more or less just links for some of the above tools.
 
 ### Extensions for VS Code
-* [EditorConfig for VS Code](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig) - This extension is required. It helps ensure some formatting is standardised over the whole project.
+* [EditorConfig for VS Code](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig) - This extension is **required**. It helps ensure formatting is standardised over the whole project.
 * [Sass](https://marketplace.visualstudio.com/items?itemName=Syler.sass-indented) - Syntax highlighting and IntelliSense for Sass.
 
 ### Emulating a focused page
