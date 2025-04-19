@@ -6,5 +6,5 @@ Welcome to the Fluent Discord wiki!
 [[acrylic]] - Help article about changing the background image  
 
 ## Going further
-[[plugin-compatibility]] - A list of plugins which have built-in compatibility patches  
+[[Legacy-BetterDiscord-Plugin-Compatibility]] - A list of plugins which have built-in compatibility patches  
 [[developing]] - Resources to help with developing or modifying the theme  
