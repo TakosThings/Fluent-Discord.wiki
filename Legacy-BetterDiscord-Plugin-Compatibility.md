@@ -1,8 +1,7 @@
-This is a list of plugins which have compatibility patches included. Almost all plugins should work correctly out of the box, but might not match the overall theme.
+This is a list of BetterDiscord plugins which have **legacy** compatibility patches included. These are no longer maintained, and may be removed when they stop working.
 
-You may ask for a plugin patch to be added by opening a [request](https://github.com/TakosThings/Fluent-Discord/issues/new?assignees=&labels=better+discord%2Cplugin+compatibility&template=plugin_compat.yml&title=Plugin+name+here).
+Almost all plugins should work correctly out of the box, but might not match the overall theme.
 
-## Compatible
 * [MemberCount](https://betterdiscord.app/plugin/MemberCount)
 * [GameActivityToggle](https://betterdiscord.app/plugin/GameActivityToggle)
 * [SpotifyControls](https://betterdiscord.app/plugin/SpotifyControls)
