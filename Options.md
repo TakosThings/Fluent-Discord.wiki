@@ -40,16 +40,9 @@ Lower values will reveal more of your background. For most images the default va
 
 There are a range of options here. `0%` is grayscale, `100%` is the 'baseline', anything above `100%` will increase the saturation of the image i.e. colours are boosted.
 
-## Guild icon size
-* **Variable**: `--fluent-guilds-icon-size`
-* **Default**: `24px`
-* **Expected value**: Minimum of `24px`, maximum of `30px`
-
-Adjusts the size of the server icons. The maximum practical size is `30px` before the image starts to overlap the unread/selected pills.
-
-## Show avatar decorations
-* **Variable**: `--fluent-show-avatar-decorations`
+## Show Nitro decorations
+* **Variable**: `--fluent-show-nitro-decorations`
 * **Default**: `none`
 * **Expected value**: `block` or `none`
 
-Set to `none` to _hide_ all avatar decorations. Set to `block` to _show_ all avatar decorations.
+Set to `none` to _hide_ decorations in chat and the member list. Set to `block` to _show_ decorations.
