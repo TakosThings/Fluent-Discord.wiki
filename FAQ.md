@@ -68,6 +68,9 @@ Colour themes are (obviously) not supported. You should have the "Dark" theme se
 ### In-app Icon
 Other In-app icons are not supported. You should have the "Blurple (Default)" option selected.
 
+### UI Density
+UI Density generally doesn't have much effect and can be kept on the default setting.
+
 ### Transparency
 Transparency isn't supported on this theme. Window snapping will also stop working properly when enabled.
 
