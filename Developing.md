@@ -17,9 +17,8 @@ These are some of the tools I use frequently. Vaguely ranked from most useful.
 ### Emulating a focused page
 Needed to theme some elements like the search bar
 1. Open Developer Tools
-2. On the Elements page, press ESC if the console isn't already open
-3. Click the 3 vertical ellipses on the left side of the console and select *Rendering* from the menu
-4. Scroll down the page (about half way) and check *Emulate a focused page*
+2. On the Elements page, click the *:hov* button in the upper-right of the styles sidebar
+3. Check *Emulate a focused page*
 
 Alternative method
 1. `setTimeout(function(){ debugger; }, 5000);` - Paste in console to pause script execution after 5 seconds. Resume execution with F8. Automatic theme reloading will not work with this method.
